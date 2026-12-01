@@ -36,6 +36,7 @@ $\color{#1b98da}And\$ $\color{#4965a1}a\$ $\color{#4c66a2}thank\$ $\color{#644c8
 [@cosplaytown](https://github.com/cosplaytown)
 [@paw-town](https://github.com/paw-town)
 [@pt-friendships](https://github.com/pt-friendships)
+[@pt-everypony](https://github.com/pt-everypony)
 
 ---
 
