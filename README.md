@@ -38,6 +38,7 @@ $\color{#1b98da}And\$ $\color{#4965a1}a\$ $\color{#4c66a2}thank\$ $\color{#644c8
 [@pt-friendships](https://github.com/pt-friendships)
 [@pt-everypony](https://github.com/pt-everypony)
 [@PT-OF-CHRISTMAS](https://github.com/PT-OF-CHRISTMAS)
+[@pt-fandom](https://github.com/pt-fandom)
 
 ---
 
